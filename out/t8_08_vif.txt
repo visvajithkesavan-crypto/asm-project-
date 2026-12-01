@@ -1,0 +1,17 @@
+Variance inflation factors (M3 design matrix)
+                 Term   VIF
+          Sex[Female] 1.031
+  Education[Graduate] 1.261
+Education[HighSchool] 1.199
+     Education[Other] 1.024
+      Marital[Single] 1.333
+       Marital[Other] 1.025
+      RepaySep[NoUse] 1.405
+   RepaySep[PaidFull] 1.592
+     RepaySep[Delay1] 1.665
+ RepaySep[Delay2plus] 1.590
+                Age10 1.385
+              L2Limit 1.422
+           PastDelays 1.597
+                 Util 1.806
+               LogPay 1.427

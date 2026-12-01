@@ -1,0 +1,18 @@
+Discrimination on the held-out test set (n = 9000)
+  AUC  M1 = 0.5567   M2 = 0.6185   M3 = 0.7627
+  M3 AUC 95% bootstrap CI (1000 resamples) = [0.7510, 0.7747]
+  No-information accuracy (predict 'no default' for all) = 77.88%
+
+(a) Conventional cut-off
+Cut-off = 0.500
+                       Pred 0  Pred 1
+Actual 0 (no default)    6661     348
+Actual 1 (default)       1302     689
+  Accuracy 81.67% | Sensitivity 34.61% | Specificity 95.03% | Precision 66.44% | F1 0.455
+
+(b) Youden-optimal cut-off (chosen on training data)
+Cut-off = 0.198
+                       Pred 0  Pred 1
+Actual 0 (no default)    5588    1421
+Actual 1 (default)        786    1205
+  Accuracy 75.48% | Sensitivity 60.52% | Specificity 79.73% | Precision 45.89% | F1 0.522

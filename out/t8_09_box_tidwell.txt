@@ -1,0 +1,7 @@
+Box-Tidwell test: x*ln(x) term added to the full model; H0: logit is linear in x
+                               Spec      Coef        z   p-value
+Age10*ln(Age10)        linear limit   0.02068   0.1403    0.8884
+Limit50k*ln(Limit50k)  linear limit   0.09145    4.673 2.967e-06
+L2Limit*ln(L2Limit)      log2 limit -0.004247 -0.06465    0.9485
+
+AIC with linear credit limit = 18281.7   AIC with log2 credit limit = 18255.8

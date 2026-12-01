@@ -1,0 +1,4 @@
+Sensitivity check: analysis repeated without the 21 multivariate outliers
+  n1 = 207, n2 = 212
+  Hotelling T^2 = 426.474,  F(6, 412) = 70.227,  p = 5.27e-60
+  LOOCV hit ratio = 85.44%

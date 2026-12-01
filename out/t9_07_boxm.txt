@@ -1,0 +1,3 @@
+Box's M test of equality of covariance matrices (pingouin, alpha = 0.001)
+     Chi2  df      pval  equal_cov
+box 461.4  21 1.682e-84      False

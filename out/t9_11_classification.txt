@@ -1,0 +1,21 @@
+(a) Resubstitution (apparent error rate, APER)
+                 Pred Solvent  Pred Bankrupt  % correct
+Actual Solvent            179             41      81.36
+Actual Bankrupt            28            192      87.27
+Overall hit ratio = 84.32%
+
+(b) Leave-one-out cross-validation (Lachenbruch hold-out)
+                 Pred Solvent  Pred Bankrupt  % correct
+Actual Solvent            178             42      80.91
+Actual Bankrupt            28            192      87.27
+Overall hit ratio = 84.09%
+
+Benchmarks
+  Proportional chance criterion C_pro = p^2 + (1-p)^2 = 50.00%
+  Hair et al. 25% rule: 1.25 x C_pro                 = 62.50%
+  Press's Q = [N - nK]^2 / [N(K-1)] = [440 - 370*2]^2 / 440 = 204.55   (chi-square(1) crit 6.63 at 0.01; p = 2.13e-46)
+  APER = 15.68%   LOOCV error E(AER) = 15.91%
+
+Hold-out check on 6379 solvent firms never used in fitting:
+  correctly classified as Solvent (specificity) = 84.01%
+  At the real prevalence of 3.23%, precision (P(bankrupt | flagged)) = 15.39%

@@ -1,0 +1,5 @@
+Quadratic discriminant analysis - leave-one-out
+                 Pred Solvent  Pred Bankrupt  % correct
+Actual Solvent            128             92      58.18
+Actual Bankrupt            19            201      91.36
+Overall hit ratio = 74.77%

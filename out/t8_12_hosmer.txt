@@ -1,0 +1,17 @@
+Hosmer-Lemeshow goodness-of-fit test (10 groups by deciles of predicted risk)
+  Training set: HL = 80.94, df = 8, p = 3.17e-14
+  Test set    : HL = 31.72, df = 8, p = 0.000105
+
+Observed vs expected defaults by risk decile (test set)
+     n  Observed defaults  Expected defaults
+g                                           
+0  900                 52               68.8
+1  900                 69               87.2
+2  900                 97               99.0
+3  900                110              110.8
+4  900                132              123.0
+5  900                152              137.0
+6  900                157              157.7
+7  900                241              201.3
+8  900                367              347.8
+9  900                614              653.0

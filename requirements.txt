@@ -1,0 +1,8 @@
+pandas
+numpy
+scipy
+statsmodels
+pingouin
+scikit-learn
+matplotlib>=3.5
+xlrd

@@ -1,0 +1,13 @@
+Fisher linear discriminant function (standardised predictors, equal priors)
+ Variable  Std. coefficient  Structure r
+DebtRatio            0.8081       0.7975
+      ROA           -0.6856      -0.6536
+    WC_TA           -0.0318      -0.5668
+  Cash_TA           -0.2011      -0.3698
+    RE_TA            0.1936      -0.3159
+AssetTurn           -0.2743      -0.2125
+
+Group centroids on discriminant function:  Bankrupt = 0.8853,  Solvent = -0.8853
+Cutting score (equal priors, equal n)     = 0.0000
+Eigenvalue = 0.7873   Canonical correlation = 0.6637   (Wilks' lambda = 1/(1+eig) = 0.5595)
+Rule: classify as Bankrupt if score > 0.0000

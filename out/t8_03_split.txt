@@ -1,0 +1,1 @@
+Stratified 70/30 split (seed 42): train n = 21000 (default 22.12%), test n = 9000 (default 22.12%)

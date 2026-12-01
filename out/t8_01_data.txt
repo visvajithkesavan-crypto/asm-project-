@@ -1,0 +1,14 @@
+Response: Default (1 = defaulted in Oct 2005, 0 = did not). N = 30000, defaults = 6636 (22.12%)
+Categorical predictors (dummy coded, reference category in brackets):
+  Sex        : Male, Female                                      [Male]
+  Education  : Graduate, University, HighSchool, Other*          [University]
+  Marital    : Married, Single, Other*                           [Married]
+  RepaySep   : NoUse(-2), PaidFull(-1), Revolving(0), Delay1(1), Delay2plus(>=2)   [Revolving]
+  * EDUCATION codes 0,4,5,6 and MARRIAGE codes 0,3 are undocumented/rare -> pooled into 'Other'
+Continuous predictors:
+  Age10      = AGE / 10                     (effect per 10 years)
+  L2Limit    = log2(LIMIT_BAL / 10,000)     (effect per doubling of credit limit)
+               [linear Limit50k = LIMIT_BAL/50,000 tried first; replaced after Box-Tidwell, see Output 8.9]
+  PastDelays = no. of months Apr-Aug with a payment delay (0-5)
+  Util       = Sept bill / credit limit, clipped to [-0.5, 1.5]
+  LogPay     = ln(1 + Sept payment amount)

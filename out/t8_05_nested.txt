@@ -1,0 +1,8 @@
+                   Model  k     LogLik  McFadden R2       AIC       BIC  LR chi2 vs null  p (vs null)
+         M1 Demographics  7 -1.101e+04     0.007669 2.204e+04  2.21e+04            170.2    2.277e-33
+       M2 + Credit limit  8  -1.07e+04      0.03549 2.142e+04  2.15e+04            787.5   9.974e-165
+M3 + Repayment behaviour 15      -9112       0.1789 1.826e+04 1.838e+04             3969            0
+
+Likelihood-ratio tests of nested models
+  M2 vs M1: G^2 = 617.34, df = 1, p = 2.84e-136
+  M3 vs M2: G^2 = 3181.91, df = 7, p = 0

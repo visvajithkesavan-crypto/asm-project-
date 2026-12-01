@@ -1,0 +1,6 @@
+One-way MANOVA (statsmodels) - effect: Group
+                        Value Num DF Den DF F Value    Pr > F
+Wilks' lambda          0.5595      6    433   56.82 1.164e-51
+Pillai's trace         0.4405      6    433   56.82 1.164e-51
+Hotelling-Lawley trace 0.7873      6    433   56.82 1.164e-51
+Roy's greatest root    0.7873      6    433   56.82 1.164e-51

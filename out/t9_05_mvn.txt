@@ -1,0 +1,3 @@
+Henze-Zirkler test of multivariate normality (pingouin)
+  Bankrupt : HZ = 6.5408, p = 0, normal = False
+  Solvent  : HZ = 7.2839, p = 0, normal = False

@@ -1,0 +1,10 @@
+Two-sample Hotelling T^2 test (pingouin.multivariate_ttest)
+             T2     F  df1  df2      pval
+hotelling 344.9 56.82    6  433 1.164e-51
+
+Manual verification
+  Mahalanobis D^2 between group centroids = 3.1350   (D = 1.7706)
+  T^2 = n1*n2/(n1+n2) * D^2               = 344.8547
+  F   = (N-p-1)/((N-2)p) * T^2            = 56.8197  on (6, 433) df
+  p-value                                 = 1.16e-51
+  F critical (alpha = 0.05)               = 2.1195

@@ -1,0 +1,4 @@
+Mahalanobis distance of each firm from its own group centroid
+Cut-off: chi-square(6) at 0.999 = 22.458
+Multivariate outliers flagged: 21 of 440 firms
+  Bankrupt: 13   Solvent: 8

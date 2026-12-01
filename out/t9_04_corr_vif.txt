@@ -1,0 +1,17 @@
+Pooled correlation matrix
+             ROA  DebtRatio  WC_TA  RE_TA  AssetTurn  Cash_TA
+ROA        1.000     -0.480  0.373  0.671      0.108    0.121
+DebtRatio -0.480      1.000 -0.615 -0.300      0.016   -0.338
+WC_TA      0.373     -0.615  1.000  0.255      0.243    0.506
+RE_TA      0.671     -0.300  0.255  1.000      0.073    0.031
+AssetTurn  0.108      0.016  0.243  0.073      1.000    0.218
+Cash_TA    0.121     -0.338  0.506  0.031      0.218    1.000
+
+Variance Inflation Factors
+ Variable   VIF
+      ROA 2.184
+DebtRatio 1.957
+    WC_TA 2.085
+    RE_TA 1.834
+AssetTurn 1.149
+  Cash_TA 1.396

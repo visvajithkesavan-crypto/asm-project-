@@ -1,0 +1,7 @@
+Full dataset: 6819 firms (220 bankrupt, 6599 solvent, 3.23% bankrupt)
+Analysis sample (Altman-style balanced design, random seed = 42):
+  Bankrupt firms  n1 = 220   (all bankrupt firms)
+  Solvent firms   n2 = 220   (simple random sample of solvent firms)
+  Total           N  = 440
+Hold-out set (solvent firms not sampled): 6379 firms
+Variables (p = 6): ROA, DebtRatio, WC_TA, RE_TA, AssetTurn, Cash_TA

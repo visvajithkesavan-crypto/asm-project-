@@ -1,0 +1,6 @@
+Joint LR test for each categorical predictor in M3 (all its dummies = 0)
+Variable dropped  LR chi2  df    p-value
+             Sex    7.791   1    0.00525
+       Education    35.32   3  1.045e-07
+         Marital    14.97   2  0.0005601
+        RepaySep     1113   4 1.449e-239

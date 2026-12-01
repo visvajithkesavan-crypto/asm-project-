@@ -1,0 +1,5 @@
+Influence diagnostics (GLM Binomial, training data, n = 21000, parameters = 16)
+  Max Cook's distance           = 0.0032   (cases with D > 1: 0)
+  Cases with D > 4/n = 0.00019: 1456 (6.93%)
+  Max leverage                  = 0.0191   (cases above 3k/n = 0.0023: 519)
+  (the 4/n rule flags many cases when n is large; the relevant check is D > 1, which no case reaches)
